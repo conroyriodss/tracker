@@ -16,6 +16,7 @@
     "data/source_freshness.csv",
     "data/vocabularies.json",
     "index.html",
+    "schemas/capability_candidate.schema.json",
     "schemas/catalog_claim.schema.json",
     "schemas/catalog_edge.schema.json",
     "schemas/catalog_manifest.schema.json",
